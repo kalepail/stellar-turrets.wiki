@@ -1,6 +1,5 @@
 ### Details `GET /`
-#### Response 
-`application/json`
+#### Response `application/json`
 ```json
 { 
     "network": "TESTNET",
@@ -9,8 +8,7 @@
 ```
 ---
 ### Toml `GET /.well-known/stellar.toml`
-#### Response 
-`text/plain`
+#### Response `text/plain`
 ```toml
 [TSS]
 TURRETS = [
