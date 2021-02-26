@@ -1,6 +1,6 @@
 # Details
-## `GET /`
-### Response 
+### `GET /`
+#### Response 
 `application/json`
 ```json
 { 
@@ -10,8 +10,8 @@
 ```
 
 # Toml
-## `GET /.well-known/stellar.toml`
-### Response 
+### `GET /.well-known/stellar.toml`
+#### Response 
 `text/plain`
 ```toml
 [TSS]
