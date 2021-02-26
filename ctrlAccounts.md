@@ -1,7 +1,5 @@
-## Heal
-### `PUT /ctrl-accounts/:ctrlAccount`
-#### Request 
-`application/json`
+### Heal `PUT /ctrl-accounts/:ctrlAccount`
+#### Request `application/json`
 ```json
 {
     "functionHash": "78565516a844fd4dfc5a7fc7da822028b04ee0aeaf981a4a914d4510906a7a32",
@@ -10,8 +8,7 @@
     "addTurret": "GB4OYM7TQTJSROWXHOJLKAX2IJ2QN4I6S6GCJH4MGWVTAO5Q5DPNADXX"
 }
 ```
-#### Response 
-`application/json`
+#### Response `application/json`
 ```json
 {
     "xdr": "AAAAAgAAAABTqjFHz0quLSka8SOrkw7R07aqDNUHAe+Qm5PX0jMiGwAAAGQAHfBZAAAADwAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAQAAAAArr/6wLdvAWAFR2sJFcN5Fy2xOkZ3C4Xrb54LTM9fAFgAAAAAAAAAAAJiWgAAAAAAAAAAA",
