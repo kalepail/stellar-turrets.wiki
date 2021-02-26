@@ -1,5 +1,3 @@
-# Turret
-
 ## Details
 ### `GET /`
 #### Response 
