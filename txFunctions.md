@@ -1,5 +1,3 @@
-# txFunctions
-
 ## Upload
 ### `POST /tx-functions`
 #### Request
