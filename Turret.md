@@ -1,5 +1,4 @@
-# Details
-### `GET /`
+### Details `GET /`
 #### Response 
 `application/json`
 ```json
@@ -8,9 +7,8 @@
     "turret": "GB4OYM7TQTJSROWXHOJLKAX2IJ2QN4I6S6GCJH4MGWVTAO5Q5DPNADXX"
 }
 ```
-
-# Toml
-### `GET /.well-known/stellar.toml`
+---
+### Toml `GET /.well-known/stellar.toml`
 #### Response 
 `text/plain`
 ```toml
