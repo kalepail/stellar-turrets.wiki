@@ -7,3 +7,4 @@ Welcome the the Stellar Turing Signing Server API docs!
 - https://tss-wrangler.everlife.workers.dev — [EverLife.AI](https://everlife.ai/)
 - https://tss-wrangler.script3.workers.dev — [Script3](https://www.script3.io/)
 - https://tss-wrangler.litemint.workers.dev - [Litemint](https://litemint.io/)
+- https://tss-wrangler.atemosta.workers.dev - [Atemosta](https://atemosta.com/)
