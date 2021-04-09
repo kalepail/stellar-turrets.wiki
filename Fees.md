@@ -16,7 +16,7 @@ The final and primary fee within the Turret protocol is the fee charged for actu
 
 The calculation is based off the number of milliseconds the txFunction is running divided by the `RUN_DIVISOR`. Consider the following example:
 ```
-txFunction runs for 5000 milliseconds (5 seconds) * a run divisor of 100000 = 0.05 XLM
+txFunction runs for 5000 milliseconds (5 seconds) * a RUN_DIVISOR of 100000 = 0.05 XLM
 ```
 That 0.05 fee would be counted against the total `txFunctionFee` for this one run and so on and so forth for every subsequent txFunction run until eventually the debts equal the total `txFunctionFee` payment value at which point the `txFunctionFee` is posted to the blockchain and the Turret gets paid and the txFunction caller will need to begin using a new `txFunctionFee` transaction.
 
