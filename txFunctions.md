@@ -7,14 +7,14 @@ txFunctionFee: AAAAAgAAAABTqjFHz0quLSka8SOrkw7R07aqDNUHAe+Qm5PX0jMiGwAAAGQAHfBZA
 ```
 #### Response `application/json`
 ```json5
-{ // 402 payment required
+{   // 402 payment required
     "message": "Failed to process txFunctionFee",
     "turret": "GB4OYM7TQTJSROWXHOJLKAX2IJ2QN4I6S6GCJH4MGWVTAO5Q5DPNADXX",
     "cost": "0.2740000"
 }
 ```
 ```json5
-{ // 200 txFunction uploaded
+{   // 200 txFunction uploaded
     "hash": "78565516a844fd4dfc5a7fc7da822028b04ee0aeaf981a4a914d4510906a7a32",
     "signer": "GB6VNMGXKHS4UTIXW7U23ZQFWD7UJIWCJNQZR7ISNKBTYNULCFQKKPIK"
 }
