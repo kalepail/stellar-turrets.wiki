@@ -1,6 +1,6 @@
 Fees are the incentive mechanic for why folks should run stable, fast, and secure Turrets. There are 2 different fees collected within the Turret protocol and 5 different variables you can play with to arrive at the right fee structure for your Turret.
 
-### Fee 1: Uploading txFunctions
+# Fee 1: Uploading txFunctions
 When a txFunction is uploaded the XLM fee which will be required is the length of the concatenated buffer of that txFunction and txFunctionFields divided by the `UPLOAD_DIVISOR` key set in the `wrangler.toml` `vars` object.
 
 For example if the txFunction has a length of `10000` and a txFunctionFields length of `100` and `UPLOAD_DIVISOR` has been set to `1000` the XLM fee would be:
