@@ -2,4 +2,3 @@
 → [Fees](./fees)  
 → [txFunctions](./txFunctions)  
 → [ctrlAccounts](./ctrlAccounts)  
-→ [txSponsors](./txSponsors)  
